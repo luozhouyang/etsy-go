@@ -1,0 +1,36 @@
+# oapi-codegen configuration for the Etsy Open API v3 SDK.
+# Official spec: https://www.etsy.com/openapi/generated/oas/3.0.0.json
+# Spec version: 3.0.0 (OpenAPI 3.0.2)
+#
+# The spec is downloaded to a temporary directory by scripts/generate.sh and
+# is not vendored in this repository. Regenerate with:
+#   go generate ./etsyapi
+# The operation list can be extended as needed; this set covers the common
+# shop, listing, inventory, receipt, transaction, user, and fulfillment flows.
+package: etsyapi
+generate:
+  models: true
+  client: true
+  embedded-spec: false
+compatibility:
+  always-prefix-enum-values: true
+output: etsy.gen.go
+output-options:
+  include-operation-ids:
+    - getListing
+    - getListingInventory
+    - updateListing
+    - findAllActiveListingsByShop
+    - findAllListingsActive
+    - getListingsByShop
+    - getShopReceipts
+    - getShopReceipt
+    - createReceiptShipment
+    - getShopReceiptTransactionsByReceipt
+    - getShopReceiptTransactionsByShop
+    - getShopReceiptTransaction
+    - getMe
+    - getUser
+    - getShop
+    - getShopByOwnerUserId
+    - findShops
