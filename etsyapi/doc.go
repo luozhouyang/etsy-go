@@ -1,5 +1,6 @@
 // Package etsyapi contains the typed Go client and models generated from the
-// official Etsy Open API v3 specification with oapi-codegen.
+// complete official Etsy Open API v3 specification (all 107 operations) with
+// oapi-codegen.
 //
 // The generated file etsy.gen.go is not edited by hand. To regenerate it, run:
 //

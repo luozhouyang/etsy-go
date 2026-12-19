@@ -7,7 +7,7 @@ set -euo pipefail
 
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 SPEC_URL="${ETSY_OPENAPI_SPEC_URL:-https://www.etsy.com/openapi/generated/oas/3.0.0.json}"
-GENERATOR_VERSION="${OAPI_CODEGEN_VERSION:-v2.4.1}"
+GENERATOR_VERSION="${OAPI_CODEGEN_VERSION:-v2.9.0}"
 
 tmp_dir="$(mktemp -d)"
 trap 'rm -rf "$tmp_dir"' EXIT

@@ -2,7 +2,7 @@
 
 A small, idiomatic Go SDK for the [Etsy Open API v3](https://developers.etsy.com/documentation/).
 
-- Typed client and models generated from Etsy's official OpenAPI 3.0.0 specification with [`oapi-codegen`](https://github.com/oapi-codegen/oapi-codegen).
+- Complete typed client and models generated from Etsy's official OpenAPI 3.0.0 specification (all 107 operations across 77 paths) with [`oapi-codegen`](https://github.com/oapi-codegen/oapi-codegen).
 - `golang.org/x/oauth2` based OAuth 2.0 PKCE helpers (authorization URL, code exchange, refresh, auto-refreshing `TokenSource`).
 - Simple client configuration for the required `x-api-key` header, static bearer token or token source, custom base URL, HTTP client, and user agent.
 - No raw OpenAPI JSON vendored in the repository or published module.
