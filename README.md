@@ -9,6 +9,12 @@ A small, idiomatic Go SDK for the [Etsy Open API v3](https://developers.etsy.com
 
 This project is not affiliated with or endorsed by Etsy, Inc. Use of the Etsy API is subject to Etsy's [API Developer Terms of Use](https://www.etsy.com/legal/api).
 
+## Documentation
+
+Full documentation: **<https://luozhouyang.com/etsy-go>**
+
+The docs source lives in the unified [`luozhouyang.com`](https://github.com/luozhouyang/luozhouyang.com/tree/main/src/content/docs/etsy-go) documentation site, built with [Cloudflare Nimbus](https://nimbus-docs.com).
+
 ## Install
 
 ```sh
@@ -52,13 +58,7 @@ func main() {
 
 `etsy.Client` embeds `*etsyapi.ClientWithResponses`, so all generated operations and response types are available directly on `*etsy.Client`. The generated package can also be imported directly as `github.com/luozhouyang/etsy-go/etsyapi`.
 
-Supported generated operations currently cover common shop, listing, inventory, receipt, transaction, user, and fulfillment flows:
-
-- Listings: `getListing`, `getListingInventory`, `updateListing`, `findAllActiveListingsByShop`, `findAllListingsActive`, `getListingsByShop`
-- Orders/fulfillment: `getShopReceipts`, `getShopReceipt`, `createReceiptShipment`, receipt transaction lookups
-- Shops/users: `getMe`, `getUser`, `getShop`, `getShopByOwnerUserId`, `findShops`
-
-To add more Etsy endpoints, extend `etsyapi/oapi-codegen.yaml` and regenerate.
+All 107 Etsy Open API v3 operations are generated, including listings, inventory, receipts and fulfillment, shops, users, taxonomy, payments, and reviews. See the [generated operations reference](https://luozhouyang.com/etsy-go/operations/) for every method, HTTP path, and signature.
 
 ## OAuth 2.0 PKCE
 
@@ -116,7 +116,7 @@ The SDK is generated from the official Etsy Open API v3 schema:
 
 - Spec URL: <https://www.etsy.com/openapi/generated/oas/3.0.0.json>
 - Spec version: OpenAPI 3.0.2 document with `info.version` 3.0.0
-- Generator: `github.com/oapi-codegen/oapi-codegen/v2/cmd/oapi-codegen` v2.4.1
+- Generator: `github.com/oapi-codegen/oapi-codegen/v2/cmd/oapi-codegen` v2.9.0 (`OAPI_CODEGEN_VERSION`)
 - Configuration: `etsyapi/oapi-codegen.yaml`
 - Generated output: `etsyapi/etsy.gen.go` (never edit by hand)
 
